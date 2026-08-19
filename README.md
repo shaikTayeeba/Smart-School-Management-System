@@ -1,13 +1,11 @@
 # 🏫 Smart School Management System
 
-<p align="center">
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
+![CustomTkinter](https://img.shields.io/badge/GUI-CustomTkinter-green)
+![SQLite](https://img.shields.io/badge/Database-SQLite-orange?logo=sqlite&logoColor=white)
+![GitHub](https://img.shields.io/badge/Platform-GitHub-black?logo=github)
 
-A modern and professional desktop-based school management application built with **Python, CustomTkinter, and SQLite**.
-
-Manage students, teachers, attendance, fees, examinations, timetables, notices, and reports from one centralized dashboard.
-
-</p>
-
+A modern desktop-based **Python School Management System** built with **CustomTkinter and SQLite**.
 ---
 
 ## 🌟 Overview
